@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">Rick &amp; Morty</string>
+    <string name="search_label">Search characters</string>
+    <string name="search_placeholder">Try Rick, Morty, or Summer</string>
+    <string name="clear_search">Clear search</string>
+    <string name="searching">Searching the multiverse…</string>
+    <string name="no_results">No characters found. Try another name.</string>
+    <plurals name="character_count">
+        <item quantity="one">%d character loaded</item>
+        <item quantity="other">%d characters loaded</item>
+    </plurals>
+    <string name="character_summary">%1$s · %2$s</string>
+    <string name="character_portrait">Portrait of %1$s</string>
+    <string name="image_unavailable">Image unavailable</string>
+    <string name="character_details">Character details</string>
+    <string name="back">Back to search</string>
+    <string name="retry">Retry</string>
+    <string name="error_title">Unable to load characters</string>
+    <string name="error_connection">Check your connection and try again.</string>
+    <string name="error_not_found">This character could not be found.</string>
+    <string name="error_server">The server is unavailable. Please try again.</string>
+    <string name="error_unexpected">Something went wrong. Please try again.</string>
+    <string name="species">Species</string>
+    <string name="status">Status</string>
+    <string name="origin">Origin</string>
+    <string name="type">Type</string>
+    <string name="created">Created</string>
+    <string name="unknown_date">Unknown date</string>
+    <string name="share_character">Share character</string>
+    <string name="share_metadata_line">%1$s: %2$s</string>
+    <string name="error_share">Unable to share this character. Please try again.</string>
+    <string name="character_image">Character portrait</string>
+</resources>
